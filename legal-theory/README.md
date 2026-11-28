@@ -15,6 +15,10 @@ The entries are **author-defined research concepts and diagnostic vocabulary**, 
 
 - **[Witness-Failure Terminology](witness-failure-terminology/README.md)** — Four diagnostic classes (**Murdered Witness, Dead Witness, Undead Witness, Suicide**) concerning premise dependence, inherited support, weakened authority, and contradiction. Research vocabulary; **not established legal doctrines**.
 
+### Profiles, attestation, and cumulative consequences
+
+- **[Implication](implication/README.md)** — Provisional theory examining interconnected profiles, limits of attestation, cumulative effects, shadow-society implications, and constitutional boundaries. **Not an established legal doctrine or adjudicated finding.**
+
 ### Knowledge integrity and poisoning concepts
 
 - **[Anti-Knowledge](anti-knowledge/README.md)** — Knowledge poisoned against reasoned inspection or for theory adoption or repudiation; identified by the author as the root of Poison Cache.
